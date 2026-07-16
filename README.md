@@ -27,4 +27,4 @@ Here are some of my strongest prototypes and jam projects, showcasing multiplaye
 * Deepening my knowledge in scalable Unity architectures and custom developer tooling.
 * Building clean, reusable C# systems for rapid jam and prototype development.
 
-📫 **Get in Touch:** [[LinkedIn Linkin]](https://www.linkedin.com/in/nazım-polat-beyaz/) | [[Itch.io Linkin]](https://wtheos.itch.io) | nazimbeyaz11@gmail.com
+📫 **Get in Touch:** [[LinkedIn]](https://www.linkedin.com/in/nazım-polat-beyaz/) | [[Itch.io]](https://wtheos.itch.io) | nazimbeyaz11@gmail.com
