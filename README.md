@@ -5,7 +5,7 @@
 I specialize in taking core gameplay ideas and rapidly building robust, scalable prototypes. My focus lies in programming gameplay mechanics, system architecture, and seamlessly integrating third-party tools and libraries (Netcode, Voice Chat, UI systems) into Unity.
 
 ### 🛠️ Tech Stack & Tools
-* **Core Engine & Languages:** Unity3D, C# *(Secondary: Lua / Roblox Studio, Flutter, RPG Maker)*
+* **Core Engine & Languages:** Unity3D, C# *(Secondary:  JavaScript, Flutter, RPG Maker)*
 * **Multiplayer & Networking:** Netcode for GameObjects (NGO), Vivox (Voice Chat)
 * **UI & Animation:** DOTween, Custom Editor Tooling
 * **Methodologies:** Rapid Prototyping, Procedural Generation, Turn-based State Machines
