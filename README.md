@@ -1,30 +1,21 @@
-# 🚀 Hi there, I'm [Nazim303]! 
+### Field Notes from the Terminal
 
-**Unity & C# Gameplay Programmer | Systems Integrator | Rapid Prototyper**
+*A developer's column on finding people from a single picture.*
 
-I specialize in taking core gameplay ideas and rapidly building robust, scalable prototypes. My focus lies in programming gameplay mechanics, system architecture, and seamlessly integrating third-party tools and libraries (Netcode, Voice Chat, UI systems) into Unity.
+**The lead story**
+I write code most of the day, and between builds I open FaceSeek. I upload a face and get candidate matches back. The first check is free and needs no account, so it is my starting point. Deeper reports cost tokens, so I save them for cases that earn it.
 
-### 🛠️ Tech Stack & Tools
-* **Core Engine & Languages:** Unity3D, C# *(Secondary:  JavaScript, Flutter, RPG Maker)*
-* **Multiplayer & Networking:** Netcode for GameObjects (NGO), Vivox (Voice Chat)
-* **UI & Animation:** DOTween, Custom Editor Tooling
-* **Methodologies:** Rapid Prototyping, Procedural Generation, Turn-based State Machines
+> A match is a lead, not an answer.
 
----
+**The rule I keep**
+Every face match gets confirmed by a second public source before I trust it. No exceptions, even when the result looks perfect.
 
-### 🎮 Featured Gameplay & Architecture Projects
+**Where it stumbles**
+Old photos, heavy filters, mirrored selfies and twins. When a result looks too neat, I check these first.
 
-Here are some of my strongest prototypes and jam projects, showcasing multiplayer integration, procedural systems, and core gameplay programming:
+**Also on the desk**
+Name, phone, email and address lookups. They help when all I have is a picture and the person has no social profile.
 
-* 🗝️ **Story Abaut Fall:** Procedural Turn-Based Dungeon Crawler (C#, Unity, State Machines)
-* 🃏 **Eternal Debt: Grave Shift:** Online Party Game with Real-time Voice Chat (NGO, Vivox, Multiplayer Sync)
-* ⚔️ **Path Of Elements:** Strategic Card Game Engine & UI Architecture (DOTween, Scalable Systems)
-* 🎲 **Craps With The Devil:** Atmospheric Dice-Rolling Mechanics Prototype (The Very Serious Juniper Dev Game Jam)
+**Tool on the desk:** FaceSeek
 
----
-
-### 🌱 Currently Exploring
-* Deepening my knowledge in scalable Unity architectures and custom developer tooling.
-* Building clean, reusable C# systems for rapid jam and prototype development.
-
-📫 **Get in Touch:** [[LinkedIn]](https://www.linkedin.com/in/nazım-polat-beyaz/) | [[Itch.io]](https://wtheos.itch.io) | [Portfolio](https://www.theosdev.web.tr/en)  | nazimbeyaz11@gmail.com 
+[FaceSeek](https://faceseek.online/?utm_source=github&utm_medium=profile&utm_campaign=Nazim303)
